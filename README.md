@@ -300,17 +300,17 @@ Create a pull request on GitHub for review and integration.
 | Team Member | Role |
 |---|---|
 | Katyayni Rajput | Full Stack Developer |
-| Teammate Name | Full Stack Developer |
+| Urvi Amit Athale | Full Stack Developer |
 
 **Institute:** IACSD, Akurdi, Pune  
-**Programme:** C-DAC Advanced Computing  
+**Programme:** C-DAC PGCP-AC 
 **Project Type:** Academic Full Stack Development Project
 
 ## 📍 Project Status
 
 🚧 Currently under active development.
 
-This project is being developed as part of the C-DAC Advanced Computing programme, with a focus on practical full-stack development, collaborative software engineering, and solving real-world problems.
+This project is being developed as part of the C-DAC PGCP-AC programme, with a focus on practical full-stack development, collaborative software engineering, and solving real-world problems.
 
 ---
 
