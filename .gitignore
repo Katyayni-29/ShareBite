@@ -1,0 +1,43 @@
+# Maven build files
+target/
+*.class
+*.log
+
+# Eclipse / Spring Tool Suite
+.settings/
+.classpath
+.project
+.factorypath
+.springBeans
+.sts4-cache/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Sensitive credentials
+.env
+.env.*
+!.env.example
+application-local.properties
+application-secret.properties
+
+# React (for future frontend)
+node_modules/
+dist/
+build/
+
+# Temporary files
+*.tmp
+*.swp
